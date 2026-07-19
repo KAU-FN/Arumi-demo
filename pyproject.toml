@@ -1,0 +1,22 @@
+[project]
+name = "anime-mcp-demo"
+version = "0.1.0"
+description = "Streamlit MCP host/client/server demo for anime search"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27,<1",
+    "mcp[cli]>=1.13,<2",
+    "streamlit>=1.40,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+    "pytest-asyncio>=0.24,<1",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
